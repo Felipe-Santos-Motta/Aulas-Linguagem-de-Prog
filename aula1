@@ -1,0 +1,29 @@
+
+public class javaAula01 {
+
+    public static void main(String[] args) {
+        System.out.println("cisco servo");
+
+        int a = 67;
+
+        int b = 67;
+        
+        double y = 67.67;
+        double z = 61.61;
+
+        System.out.println(a + b);
+        System.out.println(a - b);
+        System.out.println(a * b);
+        System.out.println(a / b);
+
+        System.out.println(z + y);
+        System.out.println(z - y);
+        System.out.println(z * y);
+        System.out.println(z / y);
+
+        if(z<y){
+            System.out.println("grandi");
+        }
+        else{System.out.println("zé pequeno");}
+    }
+}
